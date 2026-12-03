@@ -12,6 +12,7 @@ Part 1: Read file into datatype
 from google.colab import files
 import os
 from datetime import datetime
+import matplotlib.pyplot as plt
 
 # Helper function to safely cast to integer
 def safe_int(val, default=0):
@@ -87,6 +88,8 @@ class County:
     self.county = values[0]
     self.state_id = values[3]
     self.state_name = values[4]
+    self.lat = float(values[6])
+    self.lng = float(values[7])
     self.votes = safe_int(values[12])
     self.rr_votes = safe_int(values[13])
     self.bb_votes = safe_int(values[14])
@@ -232,6 +235,32 @@ def print_chart(states):
   print(f"{'Grand Total':<26}{rr_total + bb_total:>10}{rr_total:>10}{bb_total:>10}{'':>45}{rr_ev:>6}{bb_ev:>6}")
 
 print_chart(states)
+
+"""Extra Credit 1 and 2: Plot county winners"""
+
+# Plots one dot per county, green for BB and magenta for RR
+def plot_counties(counties, title):
+  for county in counties:
+    if county.bb_votes > county.rr_votes:
+      color = "green"
+    else:
+      color = "magenta"
+    plt.scatter(county.lng, county.lat, color=color, s=5)
+  plt.title(title)
+  plt.xlabel("Longitude")
+  plt.ylabel("Latitude")
+  plt.show()
+
+# Extra Credit 1: all counties
+plot_counties(counties, "County Winners (Green = BB, Magenta = RR)")
+
+# Extra Credit 2: counties in the state entered for Task 7
+state_counties = []
+for county in counties:
+  if county.state_id == state_id:
+    state_counties.append(county)
+if len(state_counties) > 0:
+  plot_counties(state_counties, state_id + " County Winners (Green = BB, Magenta = RR)")
 
 """Task 9: Results up to a certain time"""
 
