@@ -1,0 +1,43 @@
+<class 'dict'>
+<class 'list'>
+Testland: Total 350, RR 165 (47.14%), BB 185 (52.86%)
+Sampleton: Total 400, RR 250 (62.50%), BB 150 (37.50%)
+Demo State: Total 100, RR 50 (50.00%), BB 50 (50.00%)
+
+Popular Vote - RR: 465  BB: 385
+Road Runner wins the popular vote
+
+TL: BB wins 10 electoral votes
+SP: RR wins 5 electoral votes
+DS: Tie, no electoral votes awarded
+
+Electoral Vote - RR: 5  BB: 10
+Buggs Bunny wins the election
+
+Enter a State ID (ex. PA): TL
+State: Testland (TL)
+Total Votes: 350
+RR Votes: 165 (47.14%)
+BB Votes: 185 (52.86%)
+Counties Reported: 3 of 3
+Winner: BB
+Electoral Votes: 10  (RR 0, BB 10)
+
+State                 ID       Votes  RR Votes  BB Votes Counties  EV    % In    RR %    BB % RR EV BB EV
+Testland              TL         350       165       185        3  10  100.0%  47.14%  52.86%     0    10
+Sampleton             SP         400       250       150        2   5  100.0%  62.50%  37.50%     5     0
+Demo State            DS         100        50        50        1   4   50.0%  50.00%  50.00%     0     0
+Grand Total                      850       465       385                                                  5    10
+
+Enter a date and time (ex. 11/5/2024 22:00:00): 11/5/2024 21:00:00
+
+Results as of 2024-11-05 21:00:00
+Popular Vote - RR: 390  BB: 310
+Road Runner is leading the popular vote
+Electoral Vote - RR: 0  BB: 0
+The electoral vote is tied
+
+State                     % In    RR %    BB %  Leader
+Testland                 66.7%  46.67%  53.33%  BB
+Sampleton                50.0%  66.67%  33.33%  RR
+Demo State               50.0%  50.00%  50.00%  Tie

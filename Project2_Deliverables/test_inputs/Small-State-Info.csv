@@ -1,0 +1,7 @@
+Title: Small test file,,,,,,,,,,,,,,,,
+Timeframe: Test,,,,,,,,,,,,,,,,
+Location,Postal Abbreviation,Number of Registered Voters (in thousands),Registered Voters as a Share of the Voter Population,# of Individuals who Voted (in thousands),Individuals who Voted as a Share of the Voter Population,Number of Registered Voters,Total Population,Avg. # Reg. Voters/Precinct, Number of Precincts ,Number of Votes cast,Votes cast / population,Num Counties,Avg Votes per County,Electoral Votes,latitude,longitude
+United States,,0,0,0,0,0,0,0,0,0,0,"7",0,19,,
+Testland,TL,0,0,0,0,0,0,0,0,0,0,3,0,10,40.0,-80.0
+Sampleton,SP,0,0,0,0,0,0,0,0,0,0,2,0,5,41.0,-90.0
+Demo State,DS,0,0,0,0,0,0,0,0,0,0,2,0,4,42.0,-100.0

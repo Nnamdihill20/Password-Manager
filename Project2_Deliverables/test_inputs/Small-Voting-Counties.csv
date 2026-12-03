@@ -1,0 +1,7 @@
+county,county_full,county_fips,state_id,state_name,Return Time,lat,lng,population,pct_st_pop,factor,VoteCast,Votes,RR Votes,BB Votes,Return Date,Return Time,0.000277778
+North,North County,1,TL,Testland,20:10:00,40.5,-80.2,1000,0,0,0,100,60,40,11/5/2024,20:10:00,
+South,South County,2,TL,Testland,20:30:00,39.5,-80.1,2000,0,0,0,200,80,120,11/5/2024,20:30:00,
+East,East County,3,TL,Testland,21:30:00,40.0,-79.5,500,0,0,0,50,25,25,11/5/2024,21:30:00,
+Hill,Hill County,4,SP,Sampleton,20:20:00,41.2,-90.3,3000,0,0,0,300,200,100,11/5/2024,20:20:00,
+Lake,Lake County,5,SP,Sampleton,23:00:00,40.8,-89.7,1000,0,0,0,100,50,50,11/5/2024,23:00:00,
+River,River County,6,DS,Demo State,20:40:00,42.0,-100.0,1000,0,0,0,100,50,50,11/5/2024,20:40:00,

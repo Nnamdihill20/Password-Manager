@@ -1,0 +1,235 @@
+<class 'dict'>
+<class 'list'>
+Alabama: Total 1395992, RR 683530 (48.96%), BB 712462 (51.04%)
+Alaska: Total 204013, RR 116326 (57.02%), BB 87687 (42.98%)
+Arizona: Total 1900439, RR 996146 (52.42%), BB 904293 (47.58%)
+Arkansas: Total 838100, RR 426311 (50.87%), BB 411789 (49.13%)
+California: Total 8876664, RR 4073586 (45.89%), BB 4803078 (54.11%)
+Colorado: Total 1891311, RR 982308 (51.94%), BB 909003 (48.06%)
+Connecticut: Total 878403, RR 417254 (47.50%), BB 461149 (52.50%)
+Delaware: Total 298071, RR 143906 (48.28%), BB 154165 (51.72%)
+District of Columbia: Total 163111, RR 86148 (52.82%), BB 76963 (47.18%)
+Florida: Total 4507803, RR 2374046 (52.67%), BB 2133757 (47.33%)
+Georgia: Total 2887568, RR 1336637 (46.29%), BB 1550931 (53.71%)
+Hawaii: Total 329983, RR 112748 (34.17%), BB 217235 (65.83%)
+Idaho: Total 412571, RR 212355 (51.47%), BB 200216 (48.53%)
+Illinois: Total 3244545, RR 1614116 (49.75%), BB 1630429 (50.25%)
+Indiana: Total 1344180, RR 721421 (53.67%), BB 622759 (46.33%)
+Iowa: Total 725402, RR 387470 (53.41%), BB 337932 (46.59%)
+Kansas: Total 939969, RR 512139 (54.48%), BB 427830 (45.52%)
+Kentucky: Total 1203777, RR 647953 (53.83%), BB 555824 (46.17%)
+Louisiana: Total 1086611, RR 505597 (46.53%), BB 581014 (53.47%)
+Maine: Total 399452, RR 147487 (36.92%), BB 251965 (63.08%)
+Maryland: Total 1900540, RR 1029728 (54.18%), BB 870812 (45.82%)
+Massachusetts: Total 1635394, RR 841492 (51.46%), BB 793902 (48.54%)
+Michigan: Total 3675594, RR 1581769 (43.03%), BB 2093825 (56.97%)
+Minnesota: Total 2049596, RR 1064077 (51.92%), BB 985519 (48.08%)
+Mississippi: Total 733966, RR 362843 (49.44%), BB 371123 (50.56%)
+Missouri: Total 2214828, RR 1126348 (50.85%), BB 1088480 (49.15%)
+Montana: Total 330915, RR 165445 (50.00%), BB 165470 (50.00%)
+Nebraska: Total 448490, RR 209777 (46.77%), BB 238713 (53.23%)
+Nevada: Total 855405, RR 434421 (50.79%), BB 420984 (49.21%)
+New Hampshire: Total 315858, RR 124968 (39.56%), BB 190890 (60.44%)
+New Jersey: Total 2205887, RR 1092376 (49.52%), BB 1113511 (50.48%)
+New Mexico: Total 582004, RR 359966 (61.85%), BB 222038 (38.15%)
+New York: Total 5508624, RR 2677028 (48.60%), BB 2831596 (51.40%)
+North Carolina: Total 3173329, RR 1784481 (56.23%), BB 1388848 (43.77%)
+North Dakota: Total 235455, RR 138904 (58.99%), BB 96551 (41.01%)
+Ohio: Total 2806481, RR 1433038 (51.06%), BB 1373443 (48.94%)
+Oklahoma: Total 883684, RR 472917 (53.52%), BB 410767 (46.48%)
+Oregon: Total 1807571, RR 987416 (54.63%), BB 820155 (45.37%)
+Pennsylvania: Total 4217716, RR 1977991 (46.90%), BB 2239725 (53.10%)
+Rhode Island: Total 339356, RR 143321 (42.23%), BB 196035 (57.77%)
+South Carolina: Total 1052671, RR 582159 (55.30%), BB 470512 (44.70%)
+South Dakota: Total 235481, RR 129367 (54.94%), BB 106114 (45.06%)
+Tennessee: Total 1482795, RR 842314 (56.81%), BB 640481 (43.19%)
+Texas: Total 5508977, RR 3011141 (54.66%), BB 2497836 (45.34%)
+Utah: Total 770997, RR 424044 (55.00%), BB 346953 (45.00%)
+Vermont: Total 242935, RR 120382 (49.55%), BB 122553 (50.45%)
+Virginia: Total 2024924, RR 1114434 (55.04%), BB 910490 (44.96%)
+Washington: Total 2423437, RR 1154087 (47.62%), BB 1269350 (52.38%)
+West Virginia: Total 593696, RR 286411 (48.24%), BB 307285 (51.76%)
+Wisconsin: Total 1947726, RR 936535 (48.08%), BB 1011191 (51.92%)
+Wyoming: Total 132302, RR 70448 (53.25%), BB 61854 (46.75%)
+
+Popular Vote - RR: 43177112  BB: 42687487
+Road Runner wins the popular vote
+
+AL: BB wins 9 electoral votes
+AK: RR wins 3 electoral votes
+AZ: RR wins 11 electoral votes
+AR: RR wins 6 electoral votes
+CA: BB wins 54 electoral votes
+CO: RR wins 10 electoral votes
+CT: BB wins 7 electoral votes
+DE: BB wins 3 electoral votes
+DC: RR wins 3 electoral votes
+FL: RR wins 30 electoral votes
+GA: BB wins 16 electoral votes
+HI: BB wins 4 electoral votes
+ID: RR wins 4 electoral votes
+IL: BB wins 19 electoral votes
+IN: RR wins 11 electoral votes
+IA: RR wins 6 electoral votes
+KS: RR wins 6 electoral votes
+KY: RR wins 8 electoral votes
+LA: BB wins 8 electoral votes
+ME: BB wins 4 electoral votes
+MD: RR wins 10 electoral votes
+MA: RR wins 11 electoral votes
+MI: BB wins 15 electoral votes
+MN: RR wins 10 electoral votes
+MS: BB wins 6 electoral votes
+MO: RR wins 10 electoral votes
+MT: BB wins 4 electoral votes
+NE: BB wins 5 electoral votes
+NV: RR wins 6 electoral votes
+NH: BB wins 4 electoral votes
+NJ: BB wins 14 electoral votes
+NM: RR wins 5 electoral votes
+NY: BB wins 28 electoral votes
+NC: RR wins 16 electoral votes
+ND: RR wins 3 electoral votes
+OH: RR wins 17 electoral votes
+OK: RR wins 7 electoral votes
+OR: RR wins 8 electoral votes
+PA: BB wins 19 electoral votes
+RI: BB wins 4 electoral votes
+SC: RR wins 9 electoral votes
+SD: RR wins 3 electoral votes
+TN: RR wins 11 electoral votes
+TX: RR wins 40 electoral votes
+UT: RR wins 6 electoral votes
+VT: BB wins 3 electoral votes
+VA: RR wins 13 electoral votes
+WA: BB wins 12 electoral votes
+WV: BB wins 4 electoral votes
+WI: BB wins 10 electoral votes
+WY: RR wins 3 electoral votes
+
+Electoral Vote - RR: 286  BB: 252
+Road Runner wins the election
+
+Enter a State ID (ex. PA): CA
+State: California (CA)
+Total Votes: 8876664
+RR Votes: 4073586 (45.89%)
+BB Votes: 4803078 (54.11%)
+Counties Reported: 58 of 58
+Winner: BB
+Electoral Votes: 54  (RR 0, BB 54)
+
+State                 ID       Votes  RR Votes  BB Votes Counties  EV    % In    RR %    BB % RR EV BB EV
+Alabama               AL     1395992    683530    712462       67   9  100.0%  48.96%  51.04%     0     9
+Alaska                AK      204013    116326     87687       30   3  100.0%  57.02%  42.98%     3     0
+Arizona               AZ     1900439    996146    904293       15  11  100.0%  52.42%  47.58%    11     0
+Arkansas              AR      838100    426311    411789       75   6  100.0%  50.87%  49.13%     6     0
+California            CA     8876664   4073586   4803078       58  54  100.0%  45.89%  54.11%     0    54
+Colorado              CO     1891311    982308    909003       64  10  100.0%  51.94%  48.06%    10     0
+Connecticut           CT      878403    417254    461149        9   7  100.0%  47.50%  52.50%     0     7
+Delaware              DE      298071    143906    154165        3   3  100.0%  48.28%  51.72%     0     3
+District of Columbia  DC      163111     86148     76963        1   3  100.0%  52.82%  47.18%     3     0
+Florida               FL     4507803   2374046   2133757       67  30  100.0%  52.67%  47.33%    30     0
+Georgia               GA     2887568   1336637   1550931      159  16  100.0%  46.29%  53.71%     0    16
+Hawaii                HI      329983    112748    217235        5   4  100.0%  34.17%  65.83%     0     4
+Idaho                 ID      412571    212355    200216       44   4  100.0%  51.47%  48.53%     4     0
+Illinois              IL     3244545   1614116   1630429      102  19  100.0%  49.75%  50.25%     0    19
+Indiana               IN     1344180    721421    622759       92  11  100.0%  53.67%  46.33%    11     0
+Iowa                  IA      725402    387470    337932       99   6  100.0%  53.41%  46.59%     6     0
+Kansas                KS      939969    512139    427830      105   6  100.0%  54.48%  45.52%     6     0
+Kentucky              KY     1203777    647953    555824      120   8  100.0%  53.83%  46.17%     8     0
+Louisiana             LA     1086611    505597    581014       64   8  100.0%  46.53%  53.47%     0     8
+Maine                 ME      399452    147487    251965       16   4  100.0%  36.92%  63.08%     0     4
+Maryland              MD     1900540   1029728    870812       24  10  100.0%  54.18%  45.82%    10     0
+Massachusetts         MA     1635394    841492    793902       14  11  100.0%  51.46%  48.54%    11     0
+Michigan              MI     3675594   1581769   2093825       83  15  100.0%  43.03%  56.97%     0    15
+Minnesota             MN     2049596   1064077    985519       87  10  100.0%  51.92%  48.08%    10     0
+Mississippi           MS      733966    362843    371123       82   6  100.0%  49.44%  50.56%     0     6
+Missouri              MO     2214828   1126348   1088480      115  10  100.0%  50.85%  49.15%    10     0
+Montana               MT      330915    165445    165470       56   4  100.0%  50.00%  50.00%     0     4
+Nebraska              NE      448490    209777    238713       93   5  100.0%  46.77%  53.23%     0     5
+Nevada                NV      855405    434421    420984       17   6  100.0%  50.79%  49.21%     6     0
+New Hampshire         NH      315858    124968    190890       10   4  100.0%  39.56%  60.44%     0     4
+New Jersey            NJ     2205887   1092376   1113511       21  14  100.0%  49.52%  50.48%     0    14
+New Mexico            NM      582004    359966    222038       33   5  100.0%  61.85%  38.15%     5     0
+New York              NY     5508624   2677028   2831596       62  28  100.0%  48.60%  51.40%     0    28
+North Carolina        NC     3173329   1784481   1388848      100  16  100.0%  56.23%  43.77%    16     0
+North Dakota          ND      235455    138904     96551       53   3  100.0%  58.99%  41.01%     3     0
+Ohio                  OH     2806481   1433038   1373443       88  17  100.0%  51.06%  48.94%    17     0
+Oklahoma              OK      883684    472917    410767       77   7  100.0%  53.52%  46.48%     7     0
+Oregon                OR     1807571    987416    820155       36   8  100.0%  54.63%  45.37%     8     0
+Pennsylvania          PA     4217716   1977991   2239725       67  19  100.0%  46.90%  53.10%     0    19
+Rhode Island          RI      339356    143321    196035        5   4  100.0%  42.23%  57.77%     0     4
+South Carolina        SC     1052671    582159    470512       46   9  100.0%  55.30%  44.70%     9     0
+South Dakota          SD      235481    129367    106114       66   3  100.0%  54.94%  45.06%     3     0
+Tennessee             TN     1482795    842314    640481       95  11  100.0%  56.81%  43.19%    11     0
+Texas                 TX     5508977   3011141   2497836      254  40  100.0%  54.66%  45.34%    40     0
+Utah                  UT      770997    424044    346953       29   6  100.0%  55.00%  45.00%     6     0
+Vermont               VT      242935    120382    122553       14   3  100.0%  49.55%  50.45%     0     3
+Virginia              VA     2024924   1114434    910490      133  13  100.0%  55.04%  44.96%    13     0
+Washington            WA     2423437   1154087   1269350       39  12  100.0%  47.62%  52.38%     0    12
+West Virginia         WV      593696    286411    307285       55   4  100.0%  48.24%  51.76%     0     4
+Wisconsin             WI     1947726    936535   1011191       72  10  100.0%  48.08%  51.92%     0    10
+Wyoming               WY      132302     70448     61854       23   3  100.0%  53.25%  46.75%     3     0
+Grand Total                 85864599  43177112  42687487                                                286   252
+
+Enter a date and time (ex. 11/5/2024 22:00:00): 11/6/2024 23:59:59
+
+Results as of 2024-11-06 23:59:59
+Popular Vote - RR: 43177112  BB: 42687487
+Road Runner is leading the popular vote
+Electoral Vote - RR: 286  BB: 252
+Road Runner is leading the electoral vote
+
+State                     % In    RR %    BB %  Leader
+Alabama                 100.0%  48.96%  51.04%  BB
+Alaska                  100.0%  57.02%  42.98%  RR
+Arizona                 100.0%  52.42%  47.58%  RR
+Arkansas                100.0%  50.87%  49.13%  RR
+California              100.0%  45.89%  54.11%  BB
+Colorado                100.0%  51.94%  48.06%  RR
+Connecticut             100.0%  47.50%  52.50%  BB
+Delaware                100.0%  48.28%  51.72%  BB
+District of Columbia    100.0%  52.82%  47.18%  RR
+Florida                 100.0%  52.67%  47.33%  RR
+Georgia                 100.0%  46.29%  53.71%  BB
+Hawaii                  100.0%  34.17%  65.83%  BB
+Idaho                   100.0%  51.47%  48.53%  RR
+Illinois                100.0%  49.75%  50.25%  BB
+Indiana                 100.0%  53.67%  46.33%  RR
+Iowa                    100.0%  53.41%  46.59%  RR
+Kansas                  100.0%  54.48%  45.52%  RR
+Kentucky                100.0%  53.83%  46.17%  RR
+Louisiana               100.0%  46.53%  53.47%  BB
+Maine                   100.0%  36.92%  63.08%  BB
+Maryland                100.0%  54.18%  45.82%  RR
+Massachusetts           100.0%  51.46%  48.54%  RR
+Michigan                100.0%  43.03%  56.97%  BB
+Minnesota               100.0%  51.92%  48.08%  RR
+Mississippi             100.0%  49.44%  50.56%  BB
+Missouri                100.0%  50.85%  49.15%  RR
+Montana                 100.0%  50.00%  50.00%  BB
+Nebraska                100.0%  46.77%  53.23%  BB
+Nevada                  100.0%  50.79%  49.21%  RR
+New Hampshire           100.0%  39.56%  60.44%  BB
+New Jersey              100.0%  49.52%  50.48%  BB
+New Mexico              100.0%  61.85%  38.15%  RR
+New York                100.0%  48.60%  51.40%  BB
+North Carolina          100.0%  56.23%  43.77%  RR
+North Dakota            100.0%  58.99%  41.01%  RR
+Ohio                    100.0%  51.06%  48.94%  RR
+Oklahoma                100.0%  53.52%  46.48%  RR
+Oregon                  100.0%  54.63%  45.37%  RR
+Pennsylvania            100.0%  46.90%  53.10%  BB
+Rhode Island            100.0%  42.23%  57.77%  BB
+South Carolina          100.0%  55.30%  44.70%  RR
+South Dakota            100.0%  54.94%  45.06%  RR
+Tennessee               100.0%  56.81%  43.19%  RR
+Texas                   100.0%  54.66%  45.34%  RR
+Utah                    100.0%  55.00%  45.00%  RR
+Vermont                 100.0%  49.55%  50.45%  BB
+Virginia                100.0%  55.04%  44.96%  RR
+Washington              100.0%  47.62%  52.38%  BB
+West Virginia           100.0%  48.24%  51.76%  BB
+Wisconsin               100.0%  48.08%  51.92%  BB
+Wyoming                 100.0%  53.25%  46.75%  RR
