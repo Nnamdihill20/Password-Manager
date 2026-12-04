@@ -1,5 +1,3 @@
-<class 'dict'>
-<class 'list'>
 Alabama: Total 1395992, RR 683530 (48.96%), BB 712462 (51.04%)
 Alaska: Total 204013, RR 116326 (57.02%), BB 87687 (42.98%)
 Arizona: Total 1900439, RR 996146 (52.42%), BB 904293 (47.58%)
@@ -53,7 +51,7 @@ Wisconsin: Total 1947726, RR 936535 (48.08%), BB 1011191 (51.92%)
 Wyoming: Total 132302, RR 70448 (53.25%), BB 61854 (46.75%)
 
 Popular Vote - RR: 43177112  BB: 42687487
-Road Runner wins the popular vote
+Popular vote winner: Road Runner
 
 AL: BB wins 9 electoral votes
 AK: RR wins 3 electoral votes
@@ -108,7 +106,7 @@ WI: BB wins 10 electoral votes
 WY: RR wins 3 electoral votes
 
 Electoral Vote - RR: 286  BB: 252
-Road Runner wins the election
+Election winner: Road Runner
 
 Enter a State ID (ex. PA): CA
 State: California (CA)
@@ -177,9 +175,9 @@ Enter a date and time (ex. 11/5/2024 22:00:00): 11/6/2024 23:59:59
 
 Results as of 2024-11-06 23:59:59
 Popular Vote - RR: 43177112  BB: 42687487
-Road Runner is leading the popular vote
+Leading the popular vote: Road Runner
 Electoral Vote - RR: 286  BB: 252
-Road Runner is leading the electoral vote
+Leading the electoral vote: Road Runner
 
 State                     % In    RR %    BB %  Leader
 Alabama                 100.0%  48.96%  51.04%  BB
