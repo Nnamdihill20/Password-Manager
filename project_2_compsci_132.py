@@ -9,7 +9,6 @@ electoral votes, prints a summary chart, shows results up to a given
 time, and plots county winners.
 """
 
-from google.colab import files
 from datetime import datetime
 import matplotlib.pyplot as plt
 
@@ -110,8 +109,14 @@ def leader(rr, bb):
     return "Buggs Bunny"
   return "Tie"
 
-#Upload the files and read them
-files.upload()
+#In Colab, ask for the file uploads. On a computer, the CSV files
+#just need to be in the same folder as this .py file.
+try:
+  from google.colab import files
+  files.upload()
+except ImportError:
+  pass
+
 states = read_state_file("State-Info.csv")
 counties = read_county_file("Voting-Counties.csv")
 
